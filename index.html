@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wakyma Vets — Pagos en Línea | Clínica y Farmacia LaVet</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="brand-logo" href="#pagos" aria-label="Wakyma Vets">
+        <span class="wakyma">WAKYMA</span>
+        <span class="vets">VETS</span>
+      </a>
+      <div class="search-box">
+        <input type="search" placeholder="Buscar referencia, cliente o mascota..." aria-label="Buscar (demostración visual)" />
+        <span class="static-search-icon" aria-hidden="true">⌕</span>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <span class="gateway-pill">
+        <span class="status-dot"></span>
+        <span>Pasarela: Activa · Escenario demo</span>
+      </span>
+      <div class="user-profile">
+        <div class="avatar-circle">RL</div>
+        <div class="user-meta">
+          <div class="greeting">HOLA, RECEPCIÓN</div>
+          <div class="clinic">LAVET</div>
+        </div>
+      </div>
+      <span class="help-btn" title="Prototipo académico sin JavaScript">?</span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="nav-rail" aria-label="Navegación Wakyma Vets">
+      <a class="rail-item" href="#pagos" title="Módulo nativo de Wakyma Vets">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>
+        <span>Inicio</span>
+      </a>
+      <a class="rail-item" href="#pagos" title="Módulo nativo de Wakyma Vets">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        <span>Agenda</span>
+      </a>
+      <a class="rail-item" href="#pagos" title="Módulo nativo de Wakyma Vets">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <span>Clientes y Mascotas</span>
+      </a>
+      <a class="rail-item active" href="#pagos">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+        <span>Facturación</span>
+      </a>
+      <a class="rail-item" href="#pagos" title="Módulo nativo de Wakyma Vets">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/></svg>
+        <span>Centro</span>
+      </a>
+      <a class="rail-item" href="#pagos" title="Módulo nativo de Wakyma Vets">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+        <span>Hospitalización</span>
+      </a>
+      <a class="rail-item" href="#pagos" title="Módulo nativo de Wakyma Vets">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        <span>Informes</span>
+      </a>
+      <a class="rail-item" href="#pagos" title="Módulo nativo de Wakyma Vets">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/><path d="M19.4 15.4a1.65 1.65 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.65 1.65 0 0 0-1.8-.3 1.65 1.65 0 0 0-1 1.5v.1a2 2 0 1 1-4 0v-.1a1.65 1.65 0 0 0-1-1.5 1.65 1.65 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.65 1.65 0 0 0 .3-1.8 1.65 1.65 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.65 1.65 0 0 0 1.5-1 1.65 1.65 0 0 0-.3-1.8l-.1-.1A2 2 0 1 1 7 4.7l.1.1a1.65 1.65 0 0 0 1.8.3 1.65 1.65 0 0 0 1-1.5V3.5a2 2 0 1 1 4 0v.1a1.65 1.65 0 0 0 1 1.5 1.65 1.65 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.65 1.65 0 0 0-.3 1.8v.1a1.65 1.65 0 0 0 1.5 1h.1a2 2 0 1 1 0 4h-.1a1.65 1.65 0 0 0-1.5 1z"/></svg>
+        <span>Configuración</span>
+      </a>
+    </nav>
+
+    <main class="workspace">
+      <div class="wakyma-card" id="pagos">
+        <div class="card-header">
+          <div class="card-title-group">
+            <h1>Pagos en Línea <span class="cr-badge">CR-03 / EPT-09</span></h1>
+            <p class="subtitle">Integración Pasarela de Pagos y Conciliación con Wakyma Vets · Clínica y Farmacia LaVet</p>
+          </div>
+          <div class="header-actions">
+            <!-- Cambia directamente a la pestaña de Seguridad donde vive Cobro en Caja (RNF-024) -->
+            <label class="btn btn-secondary" for="tab-seguridad-radio">Cobro en Caja (Wakyma)</label>
+            <a class="btn btn-primary" href="#nuevo-enlace">+ Generar Enlace de Pago</a>
+          </div>
+        </div>
+
+        <div class="demo-note">
+          <span>ⓘ</span>
+          <div>
+            <strong>Prototipo estático</strong>
+            Los datos, estados, referencias, resultados y controles mostrados son ejemplos preparados para demostrar los flujos. No se realizan cobros, conexiones externas ni modificaciones de registros.
+          </div>
+        </div>
+
+        <!-- Control de Pestañas en Puro CSS -->
+        <input class="tab-radio" type="radio" name="tabs" id="tab-enlaces-radio" checked />
+        <input class="tab-radio" type="radio" name="tabs" id="tab-conciliacion-radio" />
+        <input class="tab-radio" type="radio" name="tabs" id="tab-seguridad-radio" />
+
+        <div class="wakyma-tabs" role="tablist" aria-label="Secciones de pagos">
+          <label class="tab-btn" for="tab-enlaces-radio">Enlaces de Pago <span class="tab-count">6</span></label>
+          <label class="tab-btn" for="tab-conciliacion-radio">Conciliación <span class="tab-count">3</span></label>
+          <label class="tab-btn" for="tab-seguridad-radio">Historial y Seguridad</label>
+        </div>
+
+        <div class="tab-panels">
+          <!-- ==================== PESTAÑA 1: ENLACES DE PAGO ==================== -->
+          <section class="tab-panel" id="panel-enlaces">
+            <!-- Control de Filtros en Puro CSS -->
+            <input class="filter-radio" type="radio" name="status-filter" id="filter-todos" checked />
+            <input class="filter-radio" type="radio" name="status-filter" id="filter-pendiente" />
+            <input class="filter-radio" type="radio" name="status-filter" id="filter-pagado" />
+            <input class="filter-radio" type="radio" name="status-filter" id="filter-expirado" />
+            <input class="filter-radio" type="radio" name="status-filter" id="filter-rechazado" />
+
+            <div class="filter-row">
+              <div class="filter-pills">
+                <label class="pill-btn" for="filter-todos">Todos</label>
+                <label class="pill-btn" for="filter-pendiente">Pendientes</label>
+                <label class="pill-btn" for="filter-pagado">Pagados</label>
+                <label class="pill-btn" for="filter-expirado">Expirados</label>
+                <label class="pill-btn" for="filter-rechazado">Rechazados</label>
+              </div>
+              <span style="font-size:12px;color:var(--text-muted)">6 registros de ejemplo</span>
+            </div>
+
+            <div class="table-wrap">
+              <table class="wakyma-table">
+                <thead>
+                  <tr>
+                    <th>Referencia Única</th>
+                    <th>Mascota y Cliente</th>
+                    <th>Concepto</th>
+                    <th class="text-right">Importe (₡)</th>
+                    <th>Canal</th>
+                    <th>Estado</th>
+                    <th>Expiración</th>
+                    <th>Escenario</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-status="pendiente">
+                    <td class="mono ref-code">PAY-LV-2027-0108</td>
+                    <td><strong>Max — Juan Carlos Pérez</strong><span class="sub-text">Resp: Recepción LaVet</span></td>
+                    <td>Consulta General + Meloxicam Vet 15ml</td>
+                    <td class="text-right"><strong>₡29,945</strong></td>
+                    <td>WhatsApp</td>
+                    <td><span class="badge badge-amber">Pendiente</span></td>
+                    <td>Hoy, 11:30 p.m.</td>
+                    <td><a class="static-link primary" href="#portal-cliente">Ver portal</a></td>
+                  </tr>
+                  <tr data-status="pagado">
+                    <td class="mono ref-code">PAY-LV-2027-0107</td>
+                    <td><strong>Luna — Ana Lucía Morales</strong><span class="sub-text">Resp: Dra. María Solís</span></td>
+                    <td>Vacuna Triple Felina + Desparasitante</td>
+                    <td class="text-right"><strong>₡23,730</strong></td>
+                    <td>WhatsApp</td>
+                    <td><span class="badge badge-blue">Pagado · por conciliar</span></td>
+                    <td>Completado</td>
+                    <td><label class="static-link teal" for="tab-conciliacion-radio">Ver conciliación</label></td>
+                  </tr>
+                  <tr data-status="pagado">
+                    <td class="mono ref-code">PAY-LV-2027-0106</td>
+                    <td><strong>Toby — Sofía Vargas Solano</strong><span class="sub-text">Resp: Dra. María Solís</span></td>
+                    <td>Hemograma Completo + Antiparasitario</td>
+                    <td class="text-right"><strong>₡32,770</strong></td>
+                    <td>Correo</td>
+                    <td><span class="badge badge-green">Conciliado</span></td>
+                    <td>Completado</td>
+                    <td><span class="sub-text mono">FE-50601012700310144</span></td>
+                  </tr>
+                  <tr data-status="pagado">
+                    <td class="mono ref-code">PAY-LV-2027-0105</td>
+                    <td><strong>Kira — Elena Rojas Quesada</strong><span class="sub-text">Resp: Recepción LaVet</span></td>
+                    <td>Control Dermatológico + Shampoo Medicado</td>
+                    <td class="text-right"><strong>₡22,035</strong></td>
+                    <td>WhatsApp</td>
+                    <td><span class="badge badge-amber">Discrepancia</span></td>
+                    <td>Completado</td>
+                    <td><label class="static-link" for="tab-conciliacion-radio">Ver detalle</label></td>
+                  </tr>
+                  <tr data-status="expirado">
+                    <td class="mono ref-code">PAY-LV-2027-0104</td>
+                    <td><strong>Thor — Roberto Castro Mora</strong><span class="sub-text">Resp: Dra. María Solís</span></td>
+                    <td>Limpieza Dental + Antibiótico</td>
+                    <td class="text-right"><strong>₡50,850</strong></td>
+                    <td>Correo</td>
+                    <td><span class="badge badge-slate">Expirado</span></td>
+                    <td>Vencido (ayer)</td>
+                    <td><a class="static-link" href="#enlace-expirado">Ver alternativa</a></td>
+                  </tr>
+                  <tr data-status="rechazado">
+                    <td class="mono ref-code">PAY-LV-2027-0103</td>
+                    <td><strong>Rocky — Luis Fernando Gómez</strong><span class="sub-text">Resp: Recepción LaVet</span></td>
+                    <td>Alimento Renal Terapéutico 2 kg</td>
+                    <td class="text-right"><strong>₡27,120</strong></td>
+                    <td>WhatsApp</td>
+                    <td><span class="badge badge-red">Rechazado</span></td>
+                    <td>Rechazado por banco</td>
+                    <td><a class="static-link" href="#enlace-expirado">Ver alternativa</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <details class="static-details" id="nuevo-enlace" open>
+              <summary>+ Generar Enlace de Pago — ejemplo de formulario (RF-033)</summary>
+              <div class="details-body">
+                <div class="static-form">
+                  <h3>Nuevo Enlace de Pago — Wakyma Vets</h3>
+                  <div class="form-grid-2">
+                    <div class="field">
+                      <label>Cliente y mascota</label>
+                      <select disabled>
+                        <option>Max — Juan Carlos Pérez</option>
+                        <option>Luna — Ana Lucía Morales</option>
+                      </select>
+                    </div>
+                    <div class="field">
+                      <label>Responsable</label>
+                      <input value="Recepción LaVet" readonly />
+                    </div>
+                    <div class="field">
+                      <label>Concepto</label>
+                      <input value="Consulta General Veterinaria" readonly />
+                    </div>
+                    <div class="field">
+                      <label>Canal de envío</label>
+                      <select disabled>
+                        <option>WhatsApp</option>
+                        <option>Correo electrónico</option>
+                      </select>
+                    </div>
+                    <div class="field">
+                      <label>Importe antes de IVA</label>
+                      <input value="₡20,000.00" readonly />
+                    </div>
+                    <div class="field">
+                      <label>Importe total (IVA 13%)</label>
+                      <input value="₡22,600.00" readonly />
+                    </div>
+                    <div class="field">
+                      <label>Referencia de ejemplo</label>
+                      <input value="PAY-LV-2027-0109" readonly />
+                    </div>
+                    <div class="field">
+                      <label>Vigencia</label>
+                      <input value="24 horas" readonly />
+                    </div>
+                  </div>
+                  <p class="form-help">Los campos se muestran como ejemplo; este prototipo no calcula ni genera enlaces reales.</p>
+                  <div class="static-actions" style="margin-top:12px">
+                    <a class="static-link primary" href="#portal-cliente">Vista previa del enlace</a>
+                    <a class="static-link" href="#enlace-generado">Ver confirmación simulada</a>
+                  </div>
+                </div>
+              </div>
+            </details>
+
+            <details class="static-details" id="portal-cliente" open>
+              <summary>Vista del cliente — portal de pago externo (RF-034)</summary>
+              <div class="details-body">
+                <div class="checkout-demo">
+                  <div class="checkout-brand">Pasarela de Pago · LaVet</div>
+                  <p class="sub-text">Pago seguro de ejemplo · Referencia PAY-LV-2027-0108</p>
+                  <h2 style="font-size:17px;margin-top:12px">Consulta General + Meloxicam Vet 15ml</h2>
+                  <p style="color:var(--text-muted);margin-top:5px">Mascota: Max · Cliente: Juan Carlos Pérez</p>
+                  <div class="checkout-total">₡29,945.00</div>
+                  <div class="field">
+                    <label>Medio de pago</label>
+                    <input value="Tarjeta de crédito o débito (vista demostrativa)" readonly />
+                  </div>
+                  <div class="field">
+                    <label>Número de tarjeta</label>
+                    <input placeholder="•••• •••• •••• ••••" disabled />
+                  </div>
+                  <div class="field">
+                    <label>Vencimiento / CVV</label>
+                    <input placeholder="MM/AA · •••" disabled />
+                  </div>
+                  <div class="demo-note warning">No introduzca información bancaria real. Esta pantalla no envía ni procesa datos.</div>
+                  <span class="badge badge-amber">Estado de ejemplo: Pendiente</span>
+                </div>
+
+                <div class="scenario-grid">
+                  <div class="scenario-card">
+                    <h3>Resultado A · Aprobado</h3>
+                    <span class="badge badge-green">Pago aprobado</span>
+                    <p>La pasarela devuelve una confirmación con referencia e importe para conciliación.</p>
+                  </div>
+                  <div class="scenario-card">
+                    <h3>Resultado B · Rechazado</h3>
+                    <span class="badge badge-red">Pago rechazado</span>
+                    <p>El pago no se registra como recibido; el enlace conserva su trazabilidad.</p>
+                  </div>
+                  <div class="scenario-card">
+                    <h3>Resultado C · Expirado</h3>
+                    <span class="badge badge-slate">Enlace expirado</span>
+                    <p>El cliente debe solicitar un nuevo enlace al personal autorizado.</p>
+                  </div>
+                  <div class="scenario-card">
+                    <h3>Resultado D · Duplicado</h3>
+                    <span class="badge badge-amber">Confirmación repetida</span>
+                    <p>La segunda notificación con la misma referencia se identifica como duplicada.</p>
+                  </div>
+                </div>
+              </div>
+            </details>
+
+            <details class="static-details" id="enlace-generado">
+              <summary>Confirmación de enlace creado — ejemplo</summary>
+              <div class="details-body">
+                <div class="demo-note success">
+                  <div>
+                    <strong>Enlace preparado (simulación)</strong>
+                    Referencia PAY-LV-2027-0109 · Importe ₡22,600.00 · Vigencia 24 horas. No se generó ni envió una URL real.
+                  </div>
+                </div>
+              </div>
+            </details>
+
+            <details class="static-details" id="enlace-expirado">
+              <summary>Enlace expirado o rechazado — escenario RF-040</summary>
+              <div class="details-body">
+                <div class="demo-note warning">
+                  <div>
+                    <strong>Enlace PAY-LV-2027-0104 vencido</strong>
+                    Para continuar, el personal autorizado revisaría la venta original y emitiría un nuevo enlace con una referencia distinta. En este prototipo se muestra el resultado esperado, sin regeneración automática.
+                  </div>
+                </div>
+                <p class="static-actions">
+                  <a class="static-link primary" href="#nuevo-enlace">Ver formulario de nuevo enlace</a>
+                </p>
+              </div>
+            </details>
+          </section>
+
+          <!-- ==================== PESTAÑA 2: CONCILIACIÓN ==================== -->
+          <section class="tab-panel" id="panel-conciliacion">
+            <div class="kpi-grid">
+              <div class="kpi-item">
+                <div class="kpi-label">Total Pagado en Línea</div>
+                <div class="kpi-value teal">₡78,540</div>
+              </div>
+              <div class="kpi-item">
+                <div class="kpi-label">Conciliados en Wakyma</div>
+                <div class="kpi-value green">1</div>
+              </div>
+              <div class="kpi-item">
+                <div class="kpi-label">Pendientes de Conciliar</div>
+                <div class="kpi-value amber">1</div>
+              </div>
+              <div class="kpi-item">
+                <div class="kpi-label">Discrepancias / Duplicados Bloq.</div>
+                <div class="kpi-value red">2</div>
+              </div>
+            </div>
+
+            <div class="demo-note">
+              <div>
+                <strong>Conciliación demostrativa (RF-036, RF-037 y RF-038)</strong>
+                Los importes y resultados son datos estáticos. La conciliación real requeriría intercambio de información con la pasarela y Wakyma.
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="wakyma-table">
+                <thead>
+                  <tr>
+                    <th>Referencia</th>
+                    <th>Mascota y Cliente</th>
+                    <th class="text-right">Importe Venta</th>
+                    <th class="text-right">Importe Pagado</th>
+                    <th>Verificación</th>
+                    <th>Duplicados</th>
+                    <th>Estado</th>
+                    <th>Acción demostrativa</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="mono ref-code">PAY-LV-2027-0107</td>
+                    <td><strong>Luna — Ana Lucía Morales</strong><span class="sub-text">Vacuna Triple Felina + Desparasitante</span></td>
+                    <td class="text-right">₡23,730</td>
+                    <td class="text-right"><strong>₡23,730</strong></td>
+                    <td><span class="badge badge-green">Match exacto</span></td>
+                    <td><span class="badge badge-slate">0 duplicados</span></td>
+                    <td><span class="badge badge-blue">Pendiente de conciliar</span></td>
+                    <td><a class="static-link teal" href="#conciliacion-ayuda">Conciliación ilustrada</a></td>
+                  </tr>
+                  <tr>
+                    <td class="mono ref-code">PAY-LV-2027-0106</td>
+                    <td><strong>Toby — Sofía Vargas Solano</strong><span class="sub-text">Hemograma Completo + Antiparasitario</span></td>
+                    <td class="text-right">₡32,770</td>
+                    <td class="text-right"><strong>₡32,770</strong></td>
+                    <td><span class="badge badge-green">Match exacto</span></td>
+                    <td><span class="badge badge-amber">1 duplicado bloqueado</span></td>
+                    <td><span class="badge badge-green">Conciliado</span><span class="sub-text mono">FE-50601012700310144</span></td>
+                    <td><span style="color:var(--status-green);font-weight:600">✓ Registrado (demo)</span></td>
+                  </tr>
+                  <tr id="discrepancia">
+                    <td class="mono ref-code">PAY-LV-2027-0105</td>
+                    <td><strong>Kira — Elena Rojas Quesada</strong><span class="sub-text">Control Dermatológico + Shampoo Medicado</span></td>
+                    <td class="text-right">₡22,035</td>
+                    <td class="text-right"><strong>₡20,035</strong></td>
+                    <td><span class="badge badge-red">Discrepancia ₡2,000</span></td>
+                    <td><span class="badge badge-slate">0 duplicados</span></td>
+                    <td><span class="badge badge-red">En revisión</span></td>
+                    <td><a class="static-link" href="#revision-discrepancia">Ver detalle</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <details class="static-details" id="conciliacion-ayuda" open>
+              <summary>Ejemplo de conciliación de un pago aprobado</summary>
+              <div class="details-body">
+                <div class="demo-note success">
+                  <div>
+                    <strong>PAY-LV-2027-0107 · Match exacto</strong>
+                    Venta Wakyma: ₡23,730 · Pago recibido: ₡23,730. Resultado esperado: asociar el pago a la operación comercial y registrar la referencia de conciliación.
+                  </div>
+                </div>
+              </div>
+            </details>
+
+            <details class="static-details" id="revision-discrepancia" open>
+              <summary>Revisión de discrepancia — RF-036 / RF-039</summary>
+              <div class="details-body">
+                <div class="scenario-card">
+                  <h3>PAY-LV-2027-0105 · Kira</h3>
+                  <div class="form-grid-2">
+                    <div>
+                      <span class="sub-text">Importe esperado (Wakyma)</span>
+                      <div class="amount">₡22,035</div>
+                    </div>
+                    <div>
+                      <span class="sub-text">Importe recibido (pasarela)</span>
+                      <div class="amount">₡20,035</div>
+                    </div>
+                  </div>
+                  <span class="badge badge-red">Diferencia: ₡2,000</span>
+                  <p style="margin-top:10px">Resultado esperado: mantener el pago en revisión y no marcar la venta como conciliada hasta resolver la diferencia.</p>
+                </div>
+              </div>
+            </details>
+          </section>
+
+          <!-- ==================== PESTAÑA 3: HISTORIAL Y SEGURIDAD ==================== -->
+          <section class="tab-panel" id="panel-seguridad">
+            <div class="two-col-grid">
+              <div>
+                <h3 class="section-heading">Controles de Seguridad e Integración (RNF-018 a RNF-024)</h3>
+                <div class="config-list">
+                  <div class="config-row">
+                    <div class="config-info">
+                      <strong>RNF-018 — No almacenar tarjetas ni CVV</strong>
+                      <span>Los datos bancarios se procesan exclusivamente en el portal externo del proveedor. Wakyma no almacena números completos ni códigos de seguridad.</span>
+                    </div>
+                    <span class="badge badge-green">Representado</span>
+                  </div>
+                  <div class="config-row">
+                    <div class="config-info">
+                      <strong>RNF-019 — Comunicaciones cifradas</strong>
+                      <span>La integración deberá utilizar conexiones HTTPS/TLS. Este prototipo no establece conexiones de red.</span>
+                    </div>
+                    <span class="badge badge-blue">Requisito documentado</span>
+                  </div>
+                  <div class="config-row">
+                    <div class="config-info">
+                      <strong>RNF-020 — Validación de autenticidad</strong>
+                      <span>Las confirmaciones deberán verificarse mediante firma/autenticación del proveedor antes de aceptarse.</span>
+                    </div>
+                    <span class="badge badge-blue">Escenario ilustrado</span>
+                  </div>
+                  <div class="config-row">
+                    <div class="config-info">
+                      <strong>RNF-021 — Disponibilidad contractual 99.9%</strong>
+                      <span>Objetivo de disponibilidad del servicio externo; el porcentaje mostrado no es una medición real.</span>
+                    </div>
+                    <span class="badge badge-blue">Dato de referencia</span>
+                  </div>
+                  <div class="config-row">
+                    <div class="config-info">
+                      <strong>RNF-022 — Credenciales protegidas</strong>
+                      <span>Las credenciales de integración deberán mantenerse cifradas y restringidas al personal autorizado. No se exponen llaves reales.</span>
+                    </div>
+                    <span class="badge badge-blue">Requisito documentado</span>
+                  </div>
+                  <div class="config-row">
+                    <div class="config-info">
+                      <strong>RNF-023 — Trazabilidad por referencia única</strong>
+                      <span>Cada operación se identifica con una referencia PAY-LV-2027-XXXX para facilitar su seguimiento.</span>
+                    </div>
+                    <span class="badge badge-green">Representado</span>
+                  </div>
+                  <div class="config-row">
+                    <div class="config-info">
+                      <strong>RNF-024 — Continuidad operativa ante caída</strong>
+                      <span>Si la pasarela externa no está disponible, el personal puede continuar registrando cobros mediante los medios nativos de Wakyma.</span>
+                    </div>
+                    <span class="badge badge-green">Escenario ilustrado</span>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 class="section-heading">Bitácora de Auditoría (RF-039)</h3>
+                <div class="audit-scroll">
+                  <table class="wakyma-table">
+                    <thead>
+                      <tr>
+                        <th>Hora</th>
+                        <th>Código</th>
+                        <th>Evento registrado</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>10:15 a.m.</td>
+                        <td><span class="badge badge-blue mono">RF-036</span></td>
+                        <td>Discrepancia detectada en PAY-LV-2027-0105: venta ₡22,035 vs pagado ₡20,035.</td>
+                      </tr>
+                      <tr>
+                        <td>09:50 a.m.</td>
+                        <td><span class="badge badge-blue mono">RF-038</span></td>
+                        <td>Confirmación duplicada identificada en PAY-LV-2027-0106.</td>
+                      </tr>
+                      <tr>
+                        <td>09:42 a.m.</td>
+                        <td><span class="badge badge-blue mono">RF-037</span></td>
+                        <td>Pago PAY-LV-2027-0106 conciliado en el escenario de demostración.</td>
+                      </tr>
+                      <tr>
+                        <td>09:10 a.m.</td>
+                        <td><span class="badge badge-blue mono">RNF-020</span></td>
+                        <td>Firma de confirmación validada en el escenario de ejemplo.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <details class="static-details" id="cobro-caja" open>
+              <summary>Cobro en Caja (Wakyma nativo) — contingencia RNF-024</summary>
+              <div class="details-body">
+                <div class="demo-note warning">
+                  <div>
+                    <strong>Escenario: pasarela externa no disponible</strong>
+                    El cobro en caja representa la alternativa operativa mediante efectivo, datáfono físico o SINPE Móvil directo. El formulario siguiente es ilustrativo y no registra una venta real.
+                  </div>
+                </div>
+                <div class="static-form">
+                  <h3>Registrar cobro en caja — ejemplo</h3>
+                  <div class="form-grid-2">
+                    <div class="field">
+                      <label>Mascota y cliente</label>
+                      <input value="Max — Juan Carlos Pérez" readonly />
+                    </div>
+                    <div class="field">
+                      <label>Concepto</label>
+                      <input value="Consulta General + Medicamento" readonly />
+                    </div>
+                    <div class="field">
+                      <label>Importe total con IVA</label>
+                      <input value="₡28,250" readonly />
+                    </div>
+                    <div class="field">
+                      <label>Medio de pago</label>
+                      <input value="Efectivo / Datáfono / SINPE Móvil" readonly />
+                    </div>
+                  </div>
+                  <span class="badge badge-green">Venta puede continuar por caja nativa</span>
+                </div>
+              </div>
+            </details>
+          </section>
+        </div>
+
+        <p class="footer-note">Wakyma Vets · Clínica y Farmacia LaVet · CR-03 / EPT-09 · Prototipo estático académico, sin procesamiento real de pagos.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
